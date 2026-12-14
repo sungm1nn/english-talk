@@ -1,0 +1,406 @@
+{
+ "id": "plans",
+ "title": "친구와 약속",
+ "emoji": "🎉",
+ "version": 1,
+ "cards": [
+  {
+   "id": "plans-001",
+   "en": "Are you free this weekend?",
+   "ko": "이번 주말에 시간 돼?",
+   "words": [
+    {
+     "w": "free",
+     "m": "한가한"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  },
+  {
+   "id": "plans-002",
+   "en": "Do you want to grab a coffee?",
+   "ko": "커피 한잔할래?",
+   "words": [
+    {
+     "w": "grab",
+     "m": "(간단히) 먹다, 마시다"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  },
+  {
+   "id": "plans-003",
+   "en": "What do you feel like doing?",
+   "ko": "뭐 하고 싶어?",
+   "words": [
+    {
+     "w": "feel like",
+     "m": "~하고 싶다"
+    }
+   ],
+   "tag": "plans",
+   "level": 2
+  },
+  {
+   "id": "plans-004",
+   "en": "How about Saturday afternoon?",
+   "ko": "토요일 오후 어때?",
+   "words": [
+    {
+     "w": "How about",
+     "m": "~ 어때?"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  },
+  {
+   "id": "plans-005",
+   "en": "That works for me.",
+   "ko": "난 그때 괜찮아.",
+   "words": [
+    {
+     "w": "work for",
+     "m": "~에게 괜찮다"
+    }
+   ],
+   "tag": "plans",
+   "level": 2
+  },
+  {
+   "id": "plans-006",
+   "en": "I'm down for that.",
+   "ko": "나 그거 좋아(콜).",
+   "words": [
+    {
+     "w": "be down for",
+     "m": "~에 찬성하다"
+    }
+   ],
+   "tag": "plans",
+   "level": 3
+  },
+  {
+   "id": "plans-007",
+   "en": "Sorry, I already have plans.",
+   "ko": "미안, 이미 약속 있어.",
+   "words": [
+    {
+     "w": "plans",
+     "m": "약속, 계획"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  },
+  {
+   "id": "plans-008",
+   "en": "Can I take a rain check?",
+   "ko": "다음으로 미뤄도 될까?",
+   "words": [
+    {
+     "w": "rain check",
+     "m": "다음 기회"
+    }
+   ],
+   "tag": "plans",
+   "level": 3
+  },
+  {
+   "id": "plans-009",
+   "en": "Let's meet in front of the station.",
+   "ko": "역 앞에서 만나자.",
+   "words": [
+    {
+     "w": "in front of",
+     "m": "~ 앞에서"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  },
+  {
+   "id": "plans-010",
+   "en": "What time should we meet?",
+   "ko": "몇 시에 만날까?",
+   "words": [
+    {
+     "w": "meet",
+     "m": "만나다"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  },
+  {
+   "id": "plans-011",
+   "en": "I'll pick you up at seven.",
+   "ko": "7시에 데리러 갈게.",
+   "words": [
+    {
+     "w": "pick up",
+     "m": "데리러 가다"
+    }
+   ],
+   "tag": "plans",
+   "level": 2
+  },
+  {
+   "id": "plans-012",
+   "en": "I'm running ten minutes late.",
+   "ko": "10분 정도 늦을 것 같아.",
+   "words": [
+    {
+     "w": "run late",
+     "m": "늦어지다"
+    }
+   ],
+   "tag": "plans",
+   "level": 2
+  },
+  {
+   "id": "plans-013",
+   "en": "I'm on my way.",
+   "ko": "지금 가는 중이야.",
+   "words": [
+    {
+     "w": "on my way",
+     "m": "가는 중"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  },
+  {
+   "id": "plans-014",
+   "en": "I'm almost there.",
+   "ko": "거의 다 왔어.",
+   "words": [
+    {
+     "w": "almost",
+     "m": "거의"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  },
+  {
+   "id": "plans-015",
+   "en": "Where are you right now?",
+   "ko": "지금 어디야?",
+   "words": [
+    {
+     "w": "right now",
+     "m": "지금"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  },
+  {
+   "id": "plans-016",
+   "en": "Let's play it by ear.",
+   "ko": "상황 봐서 정하자.",
+   "words": [
+    {
+     "w": "play it by ear",
+     "m": "그때그때 정하다"
+    }
+   ],
+   "tag": "plans",
+   "level": 3
+  },
+  {
+   "id": "plans-017",
+   "en": "Should I book a table?",
+   "ko": "자리 예약할까?",
+   "words": [
+    {
+     "w": "book",
+     "m": "예약하다"
+    }
+   ],
+   "tag": "plans",
+   "level": 2
+  },
+  {
+   "id": "plans-018",
+   "en": "Do you want to see a movie tonight?",
+   "ko": "오늘 밤에 영화 볼래?",
+   "words": [
+    {
+     "w": "see a movie",
+     "m": "영화 보다"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  },
+  {
+   "id": "plans-019",
+   "en": "I'm not really in the mood.",
+   "ko": "별로 그럴 기분이 아니야.",
+   "words": [
+    {
+     "w": "in the mood",
+     "m": "~할 기분인"
+    }
+   ],
+   "tag": "plans",
+   "level": 2
+  },
+  {
+   "id": "plans-020",
+   "en": "Something came up, so I can't make it.",
+   "ko": "일이 생겨서 못 갈 것 같아.",
+   "words": [
+    {
+     "w": "come up",
+     "m": "(일이) 생기다"
+    },
+    {
+     "w": "make it",
+     "m": "가다, 참석하다"
+    }
+   ],
+   "tag": "plans",
+   "level": 2
+  },
+  {
+   "id": "plans-021",
+   "en": "Can we reschedule?",
+   "ko": "일정 다시 잡을 수 있을까?",
+   "words": [
+    {
+     "w": "reschedule",
+     "m": "일정을 변경하다"
+    }
+   ],
+   "tag": "plans",
+   "level": 2
+  },
+  {
+   "id": "plans-022",
+   "en": "Let me check my schedule.",
+   "ko": "내 일정 좀 확인해 볼게.",
+   "words": [
+    {
+     "w": "check",
+     "m": "확인하다"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  },
+  {
+   "id": "plans-023",
+   "en": "Text me when you get there.",
+   "ko": "도착하면 문자해.",
+   "words": [
+    {
+     "w": "text",
+     "m": "문자를 보내다"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  },
+  {
+   "id": "plans-024",
+   "en": "It's been ages since we hung out.",
+   "ko": "우리 같이 논 지 엄청 오래됐다.",
+   "words": [
+    {
+     "w": "ages",
+     "m": "오랜 시간"
+    },
+    {
+     "w": "hang out",
+     "m": "어울려 놀다"
+    }
+   ],
+   "tag": "plans",
+   "level": 2
+  },
+  {
+   "id": "plans-025",
+   "en": "Count me in!",
+   "ko": "나도 끼워줘!",
+   "words": [
+    {
+     "w": "count in",
+     "m": "포함시키다"
+    }
+   ],
+   "tag": "plans",
+   "level": 2
+  },
+  {
+   "id": "plans-026",
+   "en": "I'll pass this time.",
+   "ko": "이번엔 빠질게.",
+   "words": [
+    {
+     "w": "pass",
+     "m": "거절하다, 넘어가다"
+    }
+   ],
+   "tag": "plans",
+   "level": 2
+  },
+  {
+   "id": "plans-027",
+   "en": "Who else is coming?",
+   "ko": "또 누구 와?",
+   "words": [
+    {
+     "w": "else",
+     "m": "그 밖의"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  },
+  {
+   "id": "plans-028",
+   "en": "Let's split it.",
+   "ko": "나눠서 내자.",
+   "words": [
+    {
+     "w": "split",
+     "m": "나누다"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  },
+  {
+   "id": "plans-029",
+   "en": "I had a great time today.",
+   "ko": "오늘 정말 즐거웠어.",
+   "words": [
+    {
+     "w": "have a great time",
+     "m": "즐거운 시간을 보내다"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  },
+  {
+   "id": "plans-030",
+   "en": "Let's do this again soon.",
+   "ko": "조만간 또 이렇게 하자.",
+   "words": [
+    {
+     "w": "soon",
+     "m": "곧"
+    }
+   ],
+   "tag": "plans",
+   "level": 1
+  }
+ ]
+}

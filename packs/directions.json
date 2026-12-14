@@ -1,0 +1,402 @@
+{
+ "id": "directions",
+ "title": "길 찾기 & 교통",
+ "emoji": "🚇",
+ "version": 1,
+ "cards": [
+  {
+   "id": "directions-001",
+   "en": "Excuse me, how do I get to the subway station?",
+   "ko": "실례합니다, 지하철역에 어떻게 가나요?",
+   "words": [
+    {
+     "w": "get to",
+     "m": "~에 도착하다"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-002",
+   "en": "Is it within walking distance?",
+   "ko": "걸어갈 만한 거리인가요?",
+   "words": [
+    {
+     "w": "within walking distance",
+     "m": "걸어갈 수 있는 거리에"
+    }
+   ],
+   "tag": "directions",
+   "level": 2
+  },
+  {
+   "id": "directions-003",
+   "en": "How long does it take to walk there?",
+   "ko": "거기까지 걸어서 얼마나 걸려요?",
+   "words": [
+    {
+     "w": "take",
+     "m": "(시간이) 걸리다"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-004",
+   "en": "Go straight and turn left at the corner.",
+   "ko": "쭉 가다가 모퉁이에서 왼쪽으로 도세요.",
+   "words": [
+    {
+     "w": "go straight",
+     "m": "직진하다"
+    },
+    {
+     "w": "corner",
+     "m": "모퉁이"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-005",
+   "en": "It's right across the street.",
+   "ko": "바로 길 건너편에 있어요.",
+   "words": [
+    {
+     "w": "across the street",
+     "m": "길 건너편에"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-006",
+   "en": "You can't miss it.",
+   "ko": "금방 찾으실 거예요.",
+   "words": [
+    {
+     "w": "can't miss",
+     "m": "놓칠 수 없다"
+    }
+   ],
+   "tag": "directions",
+   "level": 2
+  },
+  {
+   "id": "directions-007",
+   "en": "I think I'm lost.",
+   "ko": "길을 잃은 것 같아요.",
+   "words": [
+    {
+     "w": "lost",
+     "m": "길을 잃은"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-008",
+   "en": "Could you show me on the map?",
+   "ko": "지도에서 보여주실 수 있어요?",
+   "words": [
+    {
+     "w": "map",
+     "m": "지도"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-009",
+   "en": "Which bus goes downtown?",
+   "ko": "어느 버스가 시내로 가요?",
+   "words": [
+    {
+     "w": "downtown",
+     "m": "시내로"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-010",
+   "en": "Does this train stop at Central Station?",
+   "ko": "이 기차 중앙역에 서나요?",
+   "words": [
+    {
+     "w": "stop at",
+     "m": "~에 정차하다"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-011",
+   "en": "Where should I transfer?",
+   "ko": "어디서 갈아타야 해요?",
+   "words": [
+    {
+     "w": "transfer",
+     "m": "갈아타다"
+    }
+   ],
+   "tag": "directions",
+   "level": 2
+  },
+  {
+   "id": "directions-012",
+   "en": "How many stops is it from here?",
+   "ko": "여기서 몇 정거장이에요?",
+   "words": [
+    {
+     "w": "stop",
+     "m": "정거장"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-013",
+   "en": "Could you let me know when we get there?",
+   "ko": "도착하면 알려주실 수 있어요?",
+   "words": [
+    {
+     "w": "let me know",
+     "m": "알려주다"
+    }
+   ],
+   "tag": "directions",
+   "level": 2
+  },
+  {
+   "id": "directions-014",
+   "en": "Where can I buy a ticket?",
+   "ko": "표는 어디서 사요?",
+   "words": [
+    {
+     "w": "ticket",
+     "m": "표"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-015",
+   "en": "A one-way ticket to Boston, please.",
+   "ko": "보스턴행 편도표 한 장 주세요.",
+   "words": [
+    {
+     "w": "one-way",
+     "m": "편도"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-016",
+   "en": "Is this seat free?",
+   "ko": "이 자리 비어 있나요?",
+   "words": [
+    {
+     "w": "free",
+     "m": "비어 있는"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-017",
+   "en": "Can you take me to this address?",
+   "ko": "이 주소로 가 주실 수 있나요?",
+   "words": [
+    {
+     "w": "address",
+     "m": "주소"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-018",
+   "en": "Could you pull over here?",
+   "ko": "여기 세워 주실 수 있나요?",
+   "words": [
+    {
+     "w": "pull over",
+     "m": "차를 길가에 세우다"
+    }
+   ],
+   "tag": "directions",
+   "level": 2
+  },
+  {
+   "id": "directions-019",
+   "en": "Keep the change.",
+   "ko": "잔돈은 가지세요.",
+   "words": [
+    {
+     "w": "change",
+     "m": "잔돈"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-020",
+   "en": "How much is the fare?",
+   "ko": "요금이 얼마예요?",
+   "words": [
+    {
+     "w": "fare",
+     "m": "(교통) 요금"
+    }
+   ],
+   "tag": "directions",
+   "level": 2
+  },
+  {
+   "id": "directions-021",
+   "en": "The traffic is terrible today.",
+   "ko": "오늘 차가 정말 막히네요.",
+   "words": [
+    {
+     "w": "traffic",
+     "m": "교통량"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-022",
+   "en": "I missed my bus.",
+   "ko": "버스를 놓쳤어요.",
+   "words": [
+    {
+     "w": "miss",
+     "m": "놓치다"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-023",
+   "en": "When is the next train?",
+   "ko": "다음 기차는 언제예요?",
+   "words": [
+    {
+     "w": "next",
+     "m": "다음"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-024",
+   "en": "Is there a shortcut?",
+   "ko": "지름길 있어요?",
+   "words": [
+    {
+     "w": "shortcut",
+     "m": "지름길"
+    }
+   ],
+   "tag": "directions",
+   "level": 2
+  },
+  {
+   "id": "directions-025",
+   "en": "It's about a ten-minute walk.",
+   "ko": "걸어서 10분 정도예요.",
+   "words": [
+    {
+     "w": "a ten-minute walk",
+     "m": "걸어서 10분"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-026",
+   "en": "Take the second exit.",
+   "ko": "2번 출구로 나가세요.",
+   "words": [
+    {
+     "w": "exit",
+     "m": "출구"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-027",
+   "en": "Am I on the right train?",
+   "ko": "제가 기차를 제대로 탄 건가요?",
+   "words": [
+    {
+     "w": "right",
+     "m": "맞는"
+    }
+   ],
+   "tag": "directions",
+   "level": 2
+  },
+  {
+   "id": "directions-028",
+   "en": "This train is running late.",
+   "ko": "이 기차가 늦어지고 있어요.",
+   "words": [
+    {
+     "w": "run late",
+     "m": "늦어지다"
+    }
+   ],
+   "tag": "directions",
+   "level": 2
+  },
+  {
+   "id": "directions-029",
+   "en": "Where's the nearest bus stop?",
+   "ko": "가장 가까운 버스 정류장이 어디예요?",
+   "words": [
+    {
+     "w": "nearest",
+     "m": "가장 가까운"
+    }
+   ],
+   "tag": "directions",
+   "level": 1
+  },
+  {
+   "id": "directions-030",
+   "en": "I'm not from around here either.",
+   "ko": "저도 이 동네 사람이 아니에요.",
+   "words": [
+    {
+     "w": "around here",
+     "m": "이 근처"
+    }
+   ],
+   "tag": "directions",
+   "level": 2
+  }
+ ]
+}

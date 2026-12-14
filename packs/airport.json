@@ -1,0 +1,398 @@
+{
+ "id": "airport",
+ "title": "공항 & 여행",
+ "emoji": "✈️",
+ "version": 1,
+ "cards": [
+  {
+   "id": "airport-001",
+   "en": "Can I see your passport, please?",
+   "ko": "여권 좀 보여주시겠어요?",
+   "words": [
+    {
+     "w": "passport",
+     "m": "여권"
+    }
+   ],
+   "tag": "airport",
+   "level": 1
+  },
+  {
+   "id": "airport-002",
+   "en": "I'd like to check in for my flight.",
+   "ko": "비행기 체크인하려고요.",
+   "words": [
+    {
+     "w": "check in",
+     "m": "탑승 수속하다"
+    }
+   ],
+   "tag": "airport",
+   "level": 1
+  },
+  {
+   "id": "airport-003",
+   "en": "Can I have a window seat?",
+   "ko": "창가 자리로 주실 수 있나요?",
+   "words": [
+    {
+     "w": "window seat",
+     "m": "창가 좌석"
+    }
+   ],
+   "tag": "airport",
+   "level": 1
+  },
+  {
+   "id": "airport-004",
+   "en": "I'd prefer an aisle seat.",
+   "ko": "통로 쪽 자리가 좋아요.",
+   "words": [
+    {
+     "w": "aisle seat",
+     "m": "통로 좌석"
+    }
+   ],
+   "tag": "airport",
+   "level": 2
+  },
+  {
+   "id": "airport-005",
+   "en": "How many bags are you checking?",
+   "ko": "부칠 짐이 몇 개예요?",
+   "words": [
+    {
+     "w": "check a bag",
+     "m": "짐을 부치다"
+    }
+   ],
+   "tag": "airport",
+   "level": 2
+  },
+  {
+   "id": "airport-006",
+   "en": "Is this bag okay as a carry-on?",
+   "ko": "이 가방 기내 반입 되나요?",
+   "words": [
+    {
+     "w": "carry-on",
+     "m": "기내 반입 수하물"
+    }
+   ],
+   "tag": "airport",
+   "level": 2
+  },
+  {
+   "id": "airport-007",
+   "en": "What's the baggage allowance?",
+   "ko": "수하물 허용량이 어떻게 되나요?",
+   "words": [
+    {
+     "w": "allowance",
+     "m": "허용량"
+    }
+   ],
+   "tag": "airport",
+   "level": 3
+  },
+  {
+   "id": "airport-008",
+   "en": "Which gate do I board from?",
+   "ko": "몇 번 게이트에서 타요?",
+   "words": [
+    {
+     "w": "board",
+     "m": "탑승하다"
+    }
+   ],
+   "tag": "airport",
+   "level": 2
+  },
+  {
+   "id": "airport-009",
+   "en": "What time does boarding start?",
+   "ko": "탑승은 몇 시에 시작해요?",
+   "words": [
+    {
+     "w": "boarding",
+     "m": "탑승"
+    }
+   ],
+   "tag": "airport",
+   "level": 1
+  },
+  {
+   "id": "airport-010",
+   "en": "My flight has been delayed.",
+   "ko": "제 비행기가 지연됐어요.",
+   "words": [
+    {
+     "w": "delayed",
+     "m": "지연된"
+    }
+   ],
+   "tag": "airport",
+   "level": 1
+  },
+  {
+   "id": "airport-011",
+   "en": "I missed my connecting flight.",
+   "ko": "연결 항공편을 놓쳤어요.",
+   "words": [
+    {
+     "w": "connecting flight",
+     "m": "환승편"
+    }
+   ],
+   "tag": "airport",
+   "level": 2
+  },
+  {
+   "id": "airport-012",
+   "en": "What's the purpose of your visit?",
+   "ko": "방문 목적이 무엇입니까?",
+   "words": [
+    {
+     "w": "purpose",
+     "m": "목적"
+    }
+   ],
+   "tag": "airport",
+   "level": 2
+  },
+  {
+   "id": "airport-013",
+   "en": "I'm here on vacation.",
+   "ko": "휴가로 왔어요.",
+   "words": [
+    {
+     "w": "on vacation",
+     "m": "휴가 중인"
+    }
+   ],
+   "tag": "airport",
+   "level": 1
+  },
+  {
+   "id": "airport-014",
+   "en": "I'm here on business.",
+   "ko": "출장으로 왔어요.",
+   "words": [
+    {
+     "w": "on business",
+     "m": "업무로"
+    }
+   ],
+   "tag": "airport",
+   "level": 1
+  },
+  {
+   "id": "airport-015",
+   "en": "I'll be staying for a week.",
+   "ko": "일주일 동안 머물 거예요.",
+   "words": [
+    {
+     "w": "stay",
+     "m": "머무르다"
+    }
+   ],
+   "tag": "airport",
+   "level": 1
+  },
+  {
+   "id": "airport-016",
+   "en": "I'm staying at a hotel downtown.",
+   "ko": "시내에 있는 호텔에 묵어요.",
+   "words": [
+    {
+     "w": "downtown",
+     "m": "시내에"
+    }
+   ],
+   "tag": "airport",
+   "level": 1
+  },
+  {
+   "id": "airport-017",
+   "en": "Do you have anything to declare?",
+   "ko": "신고할 물품 있으세요?",
+   "words": [
+    {
+     "w": "declare",
+     "m": "(세관에) 신고하다"
+    }
+   ],
+   "tag": "airport",
+   "level": 3
+  },
+  {
+   "id": "airport-018",
+   "en": "Where's the baggage claim?",
+   "ko": "수하물 찾는 곳이 어디예요?",
+   "words": [
+    {
+     "w": "baggage claim",
+     "m": "수하물 찾는 곳"
+    }
+   ],
+   "tag": "airport",
+   "level": 2
+  },
+  {
+   "id": "airport-019",
+   "en": "My luggage didn't arrive.",
+   "ko": "제 짐이 안 나왔어요.",
+   "words": [
+    {
+     "w": "luggage",
+     "m": "짐"
+    }
+   ],
+   "tag": "airport",
+   "level": 1
+  },
+  {
+   "id": "airport-020",
+   "en": "Where can I exchange money?",
+   "ko": "환전은 어디서 할 수 있나요?",
+   "words": [
+    {
+     "w": "exchange",
+     "m": "환전하다"
+    }
+   ],
+   "tag": "airport",
+   "level": 1
+  },
+  {
+   "id": "airport-021",
+   "en": "Can I get some water, please?",
+   "ko": "물 좀 주시겠어요?",
+   "words": [
+    {
+     "w": "water",
+     "m": "물"
+    }
+   ],
+   "tag": "airport",
+   "level": 1
+  },
+  {
+   "id": "airport-022",
+   "en": "Could I get a blanket?",
+   "ko": "담요 하나 주실 수 있나요?",
+   "words": [
+    {
+     "w": "blanket",
+     "m": "담요"
+    }
+   ],
+   "tag": "airport",
+   "level": 1
+  },
+  {
+   "id": "airport-023",
+   "en": "Chicken or beef?",
+   "ko": "닭고기로 하시겠어요, 소고기로 하시겠어요?",
+   "words": [
+    {
+     "w": "beef",
+     "m": "소고기"
+    }
+   ],
+   "tag": "airport",
+   "level": 1
+  },
+  {
+   "id": "airport-024",
+   "en": "Could you help me put this bag up?",
+   "ko": "이 가방 올리는 것 좀 도와주실래요?",
+   "words": [
+    {
+     "w": "put up",
+     "m": "올리다"
+    }
+   ],
+   "tag": "airport",
+   "level": 2
+  },
+  {
+   "id": "airport-025",
+   "en": "Excuse me, I think you're in my seat.",
+   "ko": "실례지만, 제 자리에 앉으신 것 같아요.",
+   "words": [
+    {
+     "w": "seat",
+     "m": "좌석"
+    }
+   ],
+   "tag": "airport",
+   "level": 2
+  },
+  {
+   "id": "airport-026",
+   "en": "How long is the layover?",
+   "ko": "경유 대기 시간이 얼마나 돼요?",
+   "words": [
+    {
+     "w": "layover",
+     "m": "경유 대기"
+    }
+   ],
+   "tag": "airport",
+   "level": 3
+  },
+  {
+   "id": "airport-027",
+   "en": "Is there a shuttle to the city center?",
+   "ko": "시내로 가는 셔틀 있나요?",
+   "words": [
+    {
+     "w": "shuttle",
+     "m": "셔틀버스"
+    }
+   ],
+   "tag": "airport",
+   "level": 2
+  },
+  {
+   "id": "airport-028",
+   "en": "Could you take a picture of us?",
+   "ko": "저희 사진 좀 찍어 주실래요?",
+   "words": [
+    {
+     "w": "take a picture",
+     "m": "사진을 찍다"
+    }
+   ],
+   "tag": "airport",
+   "level": 1
+  },
+  {
+   "id": "airport-029",
+   "en": "What are some must-see places around here?",
+   "ko": "이 근처에 꼭 가봐야 할 곳이 어디예요?",
+   "words": [
+    {
+     "w": "must-see",
+     "m": "꼭 봐야 할"
+    }
+   ],
+   "tag": "airport",
+   "level": 2
+  },
+  {
+   "id": "airport-030",
+   "en": "Is it safe to walk around here at night?",
+   "ko": "밤에 이 근처 걸어 다녀도 안전한가요?",
+   "words": [
+    {
+     "w": "safe",
+     "m": "안전한"
+    }
+   ],
+   "tag": "airport",
+   "level": 2
+  }
+ ]
+}

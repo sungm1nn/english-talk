@@ -1,0 +1,398 @@
+{
+ "id": "hotel",
+ "title": "호텔",
+ "emoji": "🏨",
+ "version": 1,
+ "cards": [
+  {
+   "id": "hotel-001",
+   "en": "I'd like to check in, please.",
+   "ko": "체크인하려고요.",
+   "words": [
+    {
+     "w": "check in",
+     "m": "체크인하다"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-002",
+   "en": "I have a reservation under the name Lee.",
+   "ko": "이(Lee)라는 이름으로 예약했어요.",
+   "words": [
+    {
+     "w": "under the name",
+     "m": "~의 이름으로"
+    }
+   ],
+   "tag": "hotel",
+   "level": 2
+  },
+  {
+   "id": "hotel-003",
+   "en": "What time is check-out?",
+   "ko": "체크아웃은 몇 시예요?",
+   "words": [
+    {
+     "w": "check-out",
+     "m": "체크아웃"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-004",
+   "en": "Can I check in early?",
+   "ko": "일찍 체크인할 수 있나요?",
+   "words": [
+    {
+     "w": "early",
+     "m": "일찍"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-005",
+   "en": "Is it possible to get a late check-out?",
+   "ko": "늦게 체크아웃할 수 있을까요?",
+   "words": [
+    {
+     "w": "possible",
+     "m": "가능한"
+    }
+   ],
+   "tag": "hotel",
+   "level": 2
+  },
+  {
+   "id": "hotel-006",
+   "en": "Is breakfast included?",
+   "ko": "조식 포함인가요?",
+   "words": [
+    {
+     "w": "included",
+     "m": "포함된"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-007",
+   "en": "What time is breakfast served?",
+   "ko": "조식은 몇 시에 나와요?",
+   "words": [
+    {
+     "w": "serve",
+     "m": "(음식을) 제공하다"
+    }
+   ],
+   "tag": "hotel",
+   "level": 2
+  },
+  {
+   "id": "hotel-008",
+   "en": "Could I get a room with a view?",
+   "ko": "전망 좋은 방으로 받을 수 있을까요?",
+   "words": [
+    {
+     "w": "view",
+     "m": "전망"
+    }
+   ],
+   "tag": "hotel",
+   "level": 2
+  },
+  {
+   "id": "hotel-009",
+   "en": "Can I leave my bags here?",
+   "ko": "여기 짐 맡겨도 되나요?",
+   "words": [
+    {
+     "w": "leave",
+     "m": "맡기다, 두다"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-010",
+   "en": "The air conditioner isn't working.",
+   "ko": "에어컨이 작동을 안 해요.",
+   "words": [
+    {
+     "w": "work",
+     "m": "작동하다"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-011",
+   "en": "There's no hot water in my room.",
+   "ko": "방에 뜨거운 물이 안 나와요.",
+   "words": [
+    {
+     "w": "hot water",
+     "m": "온수"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-012",
+   "en": "Could I get some extra towels?",
+   "ko": "수건 좀 더 주실 수 있나요?",
+   "words": [
+    {
+     "w": "towel",
+     "m": "수건"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-013",
+   "en": "I locked myself out of my room.",
+   "ko": "키를 방에 두고 나와서 못 들어가요.",
+   "words": [
+    {
+     "w": "lock out",
+     "m": "(열쇠 없이) 못 들어가게 되다"
+    }
+   ],
+   "tag": "hotel",
+   "level": 3
+  },
+  {
+   "id": "hotel-014",
+   "en": "My key card doesn't work.",
+   "ko": "키 카드가 안 돼요.",
+   "words": [
+    {
+     "w": "key card",
+     "m": "카드키"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-015",
+   "en": "Could you call a taxi for me?",
+   "ko": "택시 좀 불러주실 수 있나요?",
+   "words": [
+    {
+     "w": "call a taxi",
+     "m": "택시를 부르다"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-016",
+   "en": "Is there a gym in the hotel?",
+   "ko": "호텔에 헬스장 있나요?",
+   "words": [
+    {
+     "w": "gym",
+     "m": "헬스장"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-017",
+   "en": "What's the Wi-Fi password for the rooms?",
+   "ko": "객실 와이파이 비밀번호가 뭐예요?",
+   "words": [
+    {
+     "w": "password",
+     "m": "비밀번호"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-018",
+   "en": "Could I get a wake-up call at seven?",
+   "ko": "7시에 모닝콜 해주실 수 있나요?",
+   "words": [
+    {
+     "w": "wake-up call",
+     "m": "모닝콜"
+    }
+   ],
+   "tag": "hotel",
+   "level": 2
+  },
+  {
+   "id": "hotel-019",
+   "en": "The room next door is really noisy.",
+   "ko": "옆방이 너무 시끄러워요.",
+   "words": [
+    {
+     "w": "noisy",
+     "m": "시끄러운"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-020",
+   "en": "Could I change rooms?",
+   "ko": "방을 바꿀 수 있을까요?",
+   "words": [
+    {
+     "w": "change rooms",
+     "m": "방을 바꾸다"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-021",
+   "en": "I'd like to extend my stay by one night.",
+   "ko": "하루 더 연장하고 싶어요.",
+   "words": [
+    {
+     "w": "extend",
+     "m": "연장하다"
+    }
+   ],
+   "tag": "hotel",
+   "level": 2
+  },
+  {
+   "id": "hotel-022",
+   "en": "Can you recommend a good place to eat nearby?",
+   "ko": "근처에 맛집 추천해 주실 수 있나요?",
+   "words": [
+    {
+     "w": "nearby",
+     "m": "근처에"
+    }
+   ],
+   "tag": "hotel",
+   "level": 2
+  },
+  {
+   "id": "hotel-023",
+   "en": "Is there a convenience store nearby?",
+   "ko": "근처에 편의점 있나요?",
+   "words": [
+    {
+     "w": "convenience store",
+     "m": "편의점"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-024",
+   "en": "Please do not disturb.",
+   "ko": "방해하지 마세요.",
+   "words": [
+    {
+     "w": "disturb",
+     "m": "방해하다"
+    }
+   ],
+   "tag": "hotel",
+   "level": 2
+  },
+  {
+   "id": "hotel-025",
+   "en": "Could you clean my room now?",
+   "ko": "지금 방 청소해 주실 수 있나요?",
+   "words": [
+    {
+     "w": "clean",
+     "m": "청소하다"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-026",
+   "en": "What's this charge on my bill?",
+   "ko": "계산서에 이 요금은 뭐예요?",
+   "words": [
+    {
+     "w": "charge",
+     "m": "요금"
+    }
+   ],
+   "tag": "hotel",
+   "level": 2
+  },
+  {
+   "id": "hotel-027",
+   "en": "I didn't use the minibar.",
+   "ko": "미니바는 이용 안 했어요.",
+   "words": [
+    {
+     "w": "minibar",
+     "m": "미니바"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  },
+  {
+   "id": "hotel-028",
+   "en": "Can I store my luggage after check-out?",
+   "ko": "체크아웃 후에 짐 보관할 수 있나요?",
+   "words": [
+    {
+     "w": "store",
+     "m": "보관하다"
+    }
+   ],
+   "tag": "hotel",
+   "level": 2
+  },
+  {
+   "id": "hotel-029",
+   "en": "Do you have a room available for tonight?",
+   "ko": "오늘 밤 묵을 방 있나요?",
+   "words": [
+    {
+     "w": "available",
+     "m": "이용 가능한"
+    }
+   ],
+   "tag": "hotel",
+   "level": 2
+  },
+  {
+   "id": "hotel-030",
+   "en": "Thank you, I really enjoyed my stay.",
+   "ko": "감사합니다, 정말 잘 지내다 가요.",
+   "words": [
+    {
+     "w": "stay",
+     "m": "머무름, 숙박"
+    }
+   ],
+   "tag": "hotel",
+   "level": 1
+  }
+ ]
+}

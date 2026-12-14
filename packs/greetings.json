@@ -1,0 +1,402 @@
+{
+ "id": "greetings",
+ "title": "인사 & 스몰토크",
+ "emoji": "👋",
+ "version": 1,
+ "cards": [
+  {
+   "id": "greetings-001",
+   "en": "Hey, how's it going?",
+   "ko": "안녕, 잘 지내?",
+   "words": [
+    {
+     "w": "how's it going",
+     "m": "잘 지내?"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-002",
+   "en": "Long time no see!",
+   "ko": "오랜만이야!",
+   "words": [
+    {
+     "w": "long time no see",
+     "m": "오랜만이다"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-003",
+   "en": "What have you been up to lately?",
+   "ko": "요즘 뭐 하고 지냈어?",
+   "words": [
+    {
+     "w": "be up to",
+     "m": "~하며 지내다"
+    },
+    {
+     "w": "lately",
+     "m": "최근에"
+    }
+   ],
+   "tag": "greetings",
+   "level": 2
+  },
+  {
+   "id": "greetings-004",
+   "en": "Not much, just the usual.",
+   "ko": "별일 없어, 늘 똑같지 뭐.",
+   "words": [
+    {
+     "w": "the usual",
+     "m": "늘 하던 것"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-005",
+   "en": "I've been swamped with work.",
+   "ko": "일 때문에 정신없이 바빴어.",
+   "words": [
+    {
+     "w": "swamped",
+     "m": "몹시 바쁜"
+    }
+   ],
+   "tag": "greetings",
+   "level": 2
+  },
+  {
+   "id": "greetings-006",
+   "en": "It's nice to finally meet you in person.",
+   "ko": "드디어 직접 만나게 돼서 반가워요.",
+   "words": [
+    {
+     "w": "in person",
+     "m": "직접, 대면으로"
+    }
+   ],
+   "tag": "greetings",
+   "level": 2
+  },
+  {
+   "id": "greetings-007",
+   "en": "How was your weekend?",
+   "ko": "주말 어떻게 보냈어?",
+   "words": [
+    {
+     "w": "weekend",
+     "m": "주말"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-008",
+   "en": "It was pretty relaxing, thanks for asking.",
+   "ko": "꽤 여유로웠어, 물어봐 줘서 고마워.",
+   "words": [
+    {
+     "w": "relaxing",
+     "m": "느긋한, 편안한"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-009",
+   "en": "Where are you from originally?",
+   "ko": "원래 고향이 어디예요?",
+   "words": [
+    {
+     "w": "originally",
+     "m": "원래"
+    }
+   ],
+   "tag": "greetings",
+   "level": 2
+  },
+  {
+   "id": "greetings-010",
+   "en": "I'm from Seoul, but I live in Busan now.",
+   "ko": "서울 출신인데 지금은 부산에 살아요.",
+   "words": [
+    {
+     "w": "be from",
+     "m": "~출신이다"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-011",
+   "en": "What do you do for a living?",
+   "ko": "무슨 일 하세요?",
+   "words": [
+    {
+     "w": "for a living",
+     "m": "생계로, 직업으로"
+    }
+   ],
+   "tag": "greetings",
+   "level": 2
+  },
+  {
+   "id": "greetings-012",
+   "en": "Do you have any plans for the holidays?",
+   "ko": "연휴에 무슨 계획 있어요?",
+   "words": [
+    {
+     "w": "holidays",
+     "m": "연휴"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-013",
+   "en": "The weather's been crazy lately, hasn't it?",
+   "ko": "요즘 날씨 정말 이상하지 않아요?",
+   "words": [
+    {
+     "w": "crazy",
+     "m": "이상한, 엄청난"
+    }
+   ],
+   "tag": "greetings",
+   "level": 2
+  },
+  {
+   "id": "greetings-014",
+   "en": "I can't believe it's already December.",
+   "ko": "벌써 12월이라니 믿기지 않아.",
+   "words": [
+    {
+     "w": "already",
+     "m": "벌써"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-015",
+   "en": "You look great! Did you change your hair?",
+   "ko": "좋아 보인다! 머리 바꿨어?",
+   "words": [
+    {
+     "w": "look great",
+     "m": "좋아 보이다"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-016",
+   "en": "Sorry, I didn't catch your name.",
+   "ko": "죄송해요, 성함을 잘 못 들었어요.",
+   "words": [
+    {
+     "w": "catch",
+     "m": "알아듣다"
+    }
+   ],
+   "tag": "greetings",
+   "level": 2
+  },
+  {
+   "id": "greetings-017",
+   "en": "How do you know Jake?",
+   "ko": "제이크는 어떻게 알아요?",
+   "words": [
+    {
+     "w": "know",
+     "m": "알다"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-018",
+   "en": "We used to work together.",
+   "ko": "우리 예전에 같이 일했었어요.",
+   "words": [
+    {
+     "w": "used to",
+     "m": "예전에 ~했다"
+    }
+   ],
+   "tag": "greetings",
+   "level": 2
+  },
+  {
+   "id": "greetings-019",
+   "en": "Anyway, I should get going.",
+   "ko": "아무튼, 이제 가봐야겠다.",
+   "words": [
+    {
+     "w": "get going",
+     "m": "출발하다, 가다"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-020",
+   "en": "It was great catching up with you.",
+   "ko": "오랜만에 얘기 나눠서 정말 좋았어.",
+   "words": [
+    {
+     "w": "catch up",
+     "m": "근황을 나누다"
+    }
+   ],
+   "tag": "greetings",
+   "level": 2
+  },
+  {
+   "id": "greetings-021",
+   "en": "Let's keep in touch.",
+   "ko": "계속 연락하고 지내자.",
+   "words": [
+    {
+     "w": "keep in touch",
+     "m": "연락하고 지내다"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-022",
+   "en": "Say hi to your family for me.",
+   "ko": "가족분들께 안부 전해줘.",
+   "words": [
+    {
+     "w": "say hi to",
+     "m": "~에게 안부 전하다"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-023",
+   "en": "Take care, see you around!",
+   "ko": "잘 지내, 또 보자!",
+   "words": [
+    {
+     "w": "take care",
+     "m": "잘 지내, 몸 조심해"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-024",
+   "en": "I've heard so much about you.",
+   "ko": "말씀 많이 들었어요.",
+   "words": [
+    {
+     "w": "hear about",
+     "m": "~에 대해 듣다"
+    }
+   ],
+   "tag": "greetings",
+   "level": 2
+  },
+  {
+   "id": "greetings-025",
+   "en": "Have we met before? You look familiar.",
+   "ko": "우리 전에 만난 적 있나요? 낯이 익어서요.",
+   "words": [
+    {
+     "w": "familiar",
+     "m": "낯익은"
+    }
+   ],
+   "tag": "greetings",
+   "level": 2
+  },
+  {
+   "id": "greetings-026",
+   "en": "How's your family doing?",
+   "ko": "가족들은 잘 지내?",
+   "words": [
+    {
+     "w": "doing",
+     "m": "지내다"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-027",
+   "en": "Things have been a little hectic.",
+   "ko": "요즘 좀 정신없었어.",
+   "words": [
+    {
+     "w": "hectic",
+     "m": "정신없이 바쁜"
+    }
+   ],
+   "tag": "greetings",
+   "level": 3
+  },
+  {
+   "id": "greetings-028",
+   "en": "Are you enjoying the party?",
+   "ko": "파티 즐기고 있어요?",
+   "words": [
+    {
+     "w": "enjoy",
+     "m": "즐기다"
+    }
+   ],
+   "tag": "greetings",
+   "level": 1
+  },
+  {
+   "id": "greetings-029",
+   "en": "What brings you here today?",
+   "ko": "오늘 여긴 어쩐 일이에요?",
+   "words": [
+    {
+     "w": "bring",
+     "m": "오게 하다"
+    }
+   ],
+   "tag": "greetings",
+   "level": 2
+  },
+  {
+   "id": "greetings-030",
+   "en": "I'm glad we ran into each other.",
+   "ko": "이렇게 우연히 만나서 반가웠어.",
+   "words": [
+    {
+     "w": "run into",
+     "m": "우연히 만나다"
+    }
+   ],
+   "tag": "greetings",
+   "level": 2
+  }
+ ]
+}

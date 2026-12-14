@@ -1,0 +1,410 @@
+{
+ "id": "cafe",
+ "title": "카페",
+ "emoji": "☕",
+ "version": 1,
+ "cards": [
+  {
+   "id": "cafe-001",
+   "en": "Can I get a medium iced Americano, please?",
+   "ko": "아이스 아메리카노 미디엄으로 하나 주세요.",
+   "words": [
+    {
+     "w": "Can I get",
+     "m": "~ 주시겠어요?"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-002",
+   "en": "For here or to go?",
+   "ko": "드시고 가세요, 가져가세요?",
+   "words": [
+    {
+     "w": "for here",
+     "m": "매장에서"
+    },
+    {
+     "w": "to go",
+     "m": "포장"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-003",
+   "en": "To go, please.",
+   "ko": "가져갈게요.",
+   "words": [
+    {
+     "w": "to go",
+     "m": "포장"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-004",
+   "en": "Could I get that with oat milk instead?",
+   "ko": "대신 귀리 우유로 바꿔 주실 수 있나요?",
+   "words": [
+    {
+     "w": "instead",
+     "m": "대신에"
+    },
+    {
+     "w": "oat milk",
+     "m": "귀리 우유"
+    }
+   ],
+   "tag": "cafe",
+   "level": 2
+  },
+  {
+   "id": "cafe-005",
+   "en": "Can you make it less sweet?",
+   "ko": "덜 달게 해주실 수 있어요?",
+   "words": [
+    {
+     "w": "less sweet",
+     "m": "덜 단"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-006",
+   "en": "What do you recommend?",
+   "ko": "뭐 추천하세요?",
+   "words": [
+    {
+     "w": "recommend",
+     "m": "추천하다"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-007",
+   "en": "I'll have the same.",
+   "ko": "저도 같은 걸로 할게요.",
+   "words": [
+    {
+     "w": "the same",
+     "m": "같은 것"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-008",
+   "en": "Could I get an extra shot?",
+   "ko": "샷 추가해 주실 수 있나요?",
+   "words": [
+    {
+     "w": "extra shot",
+     "m": "샷 추가"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-009",
+   "en": "Can I have it decaf?",
+   "ko": "디카페인으로 주실 수 있나요?",
+   "words": [
+    {
+     "w": "decaf",
+     "m": "디카페인"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-010",
+   "en": "What sizes do you have?",
+   "ko": "사이즈 어떤 게 있어요?",
+   "words": [
+    {
+     "w": "size",
+     "m": "크기"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-011",
+   "en": "Is there Wi-Fi here?",
+   "ko": "여기 와이파이 있나요?",
+   "words": [
+    {
+     "w": "Wi-Fi",
+     "m": "와이파이"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-012",
+   "en": "What's the Wi-Fi password?",
+   "ko": "와이파이 비밀번호가 뭐예요?",
+   "words": [
+    {
+     "w": "password",
+     "m": "비밀번호"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-013",
+   "en": "Is this seat taken?",
+   "ko": "이 자리 주인 있나요?",
+   "words": [
+    {
+     "w": "taken",
+     "m": "(자리가) 찬"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-014",
+   "en": "Do you mind if I sit here?",
+   "ko": "여기 앉아도 될까요?",
+   "words": [
+    {
+     "w": "Do you mind if",
+     "m": "~해도 괜찮을까요?"
+    }
+   ],
+   "tag": "cafe",
+   "level": 2
+  },
+  {
+   "id": "cafe-015",
+   "en": "Can I pay by card?",
+   "ko": "카드로 계산해도 되나요?",
+   "words": [
+    {
+     "w": "pay by card",
+     "m": "카드로 결제하다"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-016",
+   "en": "Could I get a receipt, please?",
+   "ko": "영수증 주시겠어요?",
+   "words": [
+    {
+     "w": "receipt",
+     "m": "영수증"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-017",
+   "en": "Can I get a refill?",
+   "ko": "리필 되나요?",
+   "words": [
+    {
+     "w": "refill",
+     "m": "리필"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-018",
+   "en": "I think there's been a mistake with my order.",
+   "ko": "제 주문이 잘못 나온 것 같아요.",
+   "words": [
+    {
+     "w": "mistake",
+     "m": "실수"
+    }
+   ],
+   "tag": "cafe",
+   "level": 2
+  },
+  {
+   "id": "cafe-019",
+   "en": "I ordered a latte, not a cappuccino.",
+   "ko": "카푸치노가 아니라 라떼를 시켰는데요.",
+   "words": [
+    {
+     "w": "order",
+     "m": "주문하다"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-020",
+   "en": "How long will it take?",
+   "ko": "얼마나 걸릴까요?",
+   "words": [
+    {
+     "w": "take",
+     "m": "(시간이) 걸리다"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-021",
+   "en": "Could you warm this up for me?",
+   "ko": "이것 좀 데워 주실 수 있나요?",
+   "words": [
+    {
+     "w": "warm up",
+     "m": "데우다"
+    }
+   ],
+   "tag": "cafe",
+   "level": 2
+  },
+  {
+   "id": "cafe-022",
+   "en": "Do you have anything without nuts?",
+   "ko": "견과류 안 들어간 것도 있어요?",
+   "words": [
+    {
+     "w": "without",
+     "m": "~없이"
+    },
+    {
+     "w": "nuts",
+     "m": "견과류"
+    }
+   ],
+   "tag": "cafe",
+   "level": 2
+  },
+  {
+   "id": "cafe-023",
+   "en": "Could I get a little more ice?",
+   "ko": "얼음 조금만 더 주실 수 있나요?",
+   "words": [
+    {
+     "w": "a little more",
+     "m": "조금 더"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-024",
+   "en": "Just a little ice, please.",
+   "ko": "얼음은 조금만 넣어 주세요.",
+   "words": [
+    {
+     "w": "a little",
+     "m": "조금"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-025",
+   "en": "Can I get a cup of water too?",
+   "ko": "물도 한 잔 주실 수 있나요?",
+   "words": [
+    {
+     "w": "a cup of",
+     "m": "한 잔의"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-026",
+   "en": "Do you have a stamp card?",
+   "ko": "적립 카드(스탬프 카드) 있나요?",
+   "words": [
+    {
+     "w": "stamp card",
+     "m": "적립 카드"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-027",
+   "en": "That's all, thanks.",
+   "ko": "그거면 됐어요, 감사합니다.",
+   "words": [
+    {
+     "w": "That's all",
+     "m": "그게 다예요"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-028",
+   "en": "Are you open until late?",
+   "ko": "늦게까지 영업하세요?",
+   "words": [
+    {
+     "w": "open",
+     "m": "영업 중인"
+    }
+   ],
+   "tag": "cafe",
+   "level": 2
+  },
+  {
+   "id": "cafe-029",
+   "en": "Where's the restroom?",
+   "ko": "화장실이 어디예요?",
+   "words": [
+    {
+     "w": "restroom",
+     "m": "화장실"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  },
+  {
+   "id": "cafe-030",
+   "en": "Could I have a lid for this?",
+   "ko": "이거 뚜껑 좀 주시겠어요?",
+   "words": [
+    {
+     "w": "lid",
+     "m": "뚜껑"
+    }
+   ],
+   "tag": "cafe",
+   "level": 1
+  }
+ ]
+}

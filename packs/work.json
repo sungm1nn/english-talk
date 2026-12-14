@@ -1,0 +1,398 @@
+{
+ "id": "work",
+ "title": "회사 & 업무",
+ "emoji": "💼",
+ "version": 1,
+ "cards": [
+  {
+   "id": "work-001",
+   "en": "Do you have a minute?",
+   "ko": "잠깐 시간 있어요?",
+   "words": [
+    {
+     "w": "have a minute",
+     "m": "잠깐 시간이 있다"
+    }
+   ],
+   "tag": "work",
+   "level": 1
+  },
+  {
+   "id": "work-002",
+   "en": "Let me get back to you on that.",
+   "ko": "그건 확인하고 다시 알려드릴게요.",
+   "words": [
+    {
+     "w": "get back to",
+     "m": "나중에 다시 연락하다"
+    }
+   ],
+   "tag": "work",
+   "level": 2
+  },
+  {
+   "id": "work-003",
+   "en": "Could you send me the file?",
+   "ko": "그 파일 좀 보내주실래요?",
+   "words": [
+    {
+     "w": "send",
+     "m": "보내다"
+    }
+   ],
+   "tag": "work",
+   "level": 1
+  },
+  {
+   "id": "work-004",
+   "en": "When is the deadline?",
+   "ko": "마감이 언제예요?",
+   "words": [
+    {
+     "w": "deadline",
+     "m": "마감 기한"
+    }
+   ],
+   "tag": "work",
+   "level": 1
+  },
+  {
+   "id": "work-005",
+   "en": "I'm running a little behind schedule.",
+   "ko": "일정보다 조금 늦어지고 있어요.",
+   "words": [
+    {
+     "w": "behind schedule",
+     "m": "예정보다 늦은"
+    }
+   ],
+   "tag": "work",
+   "level": 2
+  },
+  {
+   "id": "work-006",
+   "en": "Can we push the meeting to tomorrow?",
+   "ko": "회의를 내일로 미룰 수 있을까요?",
+   "words": [
+    {
+     "w": "push",
+     "m": "(일정을) 미루다"
+    }
+   ],
+   "tag": "work",
+   "level": 2
+  },
+  {
+   "id": "work-007",
+   "en": "Let's touch base next week.",
+   "ko": "다음 주에 한번 다시 얘기해요.",
+   "words": [
+    {
+     "w": "touch base",
+     "m": "연락하다, 점검하다"
+    }
+   ],
+   "tag": "work",
+   "level": 3
+  },
+  {
+   "id": "work-008",
+   "en": "I'll keep you posted.",
+   "ko": "진행 상황 계속 알려드릴게요.",
+   "words": [
+    {
+     "w": "keep posted",
+     "m": "계속 소식을 알려주다"
+    }
+   ],
+   "tag": "work",
+   "level": 2
+  },
+  {
+   "id": "work-009",
+   "en": "Sorry, could you repeat that?",
+   "ko": "죄송한데, 다시 한번 말씀해 주시겠어요?",
+   "words": [
+    {
+     "w": "repeat",
+     "m": "반복하다"
+    }
+   ],
+   "tag": "work",
+   "level": 1
+  },
+  {
+   "id": "work-010",
+   "en": "Could you speak a little slower?",
+   "ko": "조금만 천천히 말씀해 주실래요?",
+   "words": [
+    {
+     "w": "slower",
+     "m": "더 천천히"
+    }
+   ],
+   "tag": "work",
+   "level": 1
+  },
+  {
+   "id": "work-011",
+   "en": "Just to make sure I understand.",
+   "ko": "제가 제대로 이해했는지 확인하자면요.",
+   "words": [
+    {
+     "w": "make sure",
+     "m": "확실히 하다"
+    }
+   ],
+   "tag": "work",
+   "level": 2
+  },
+  {
+   "id": "work-012",
+   "en": "That makes sense.",
+   "ko": "그거 말 되네요(이해돼요).",
+   "words": [
+    {
+     "w": "make sense",
+     "m": "말이 되다"
+    }
+   ],
+   "tag": "work",
+   "level": 1
+  },
+  {
+   "id": "work-013",
+   "en": "I see your point, but I'm not sure.",
+   "ko": "무슨 말씀인지 알겠는데, 잘 모르겠어요.",
+   "words": [
+    {
+     "w": "point",
+     "m": "요점"
+    }
+   ],
+   "tag": "work",
+   "level": 2
+  },
+  {
+   "id": "work-014",
+   "en": "I'm working on it right now.",
+   "ko": "지금 그거 작업 중이에요.",
+   "words": [
+    {
+     "w": "work on",
+     "m": "~을 작업하다"
+    }
+   ],
+   "tag": "work",
+   "level": 1
+  },
+  {
+   "id": "work-015",
+   "en": "I'll have it done by Friday.",
+   "ko": "금요일까지 끝내 놓을게요.",
+   "words": [
+    {
+     "w": "have it done",
+     "m": "끝내 놓다"
+    }
+   ],
+   "tag": "work",
+   "level": 2
+  },
+  {
+   "id": "work-016",
+   "en": "Could you take a look at this?",
+   "ko": "이것 좀 봐 주실 수 있나요?",
+   "words": [
+    {
+     "w": "take a look",
+     "m": "한번 보다"
+    }
+   ],
+   "tag": "work",
+   "level": 1
+  },
+  {
+   "id": "work-017",
+   "en": "I'm out of the office tomorrow.",
+   "ko": "저 내일 사무실에 없어요.",
+   "words": [
+    {
+     "w": "out of the office",
+     "m": "부재중인"
+    }
+   ],
+   "tag": "work",
+   "level": 2
+  },
+  {
+   "id": "work-018",
+   "en": "Let's call it a day.",
+   "ko": "오늘은 여기까지 하죠.",
+   "words": [
+    {
+     "w": "call it a day",
+     "m": "그만 끝내다"
+    }
+   ],
+   "tag": "work",
+   "level": 2
+  },
+  {
+   "id": "work-019",
+   "en": "Great job on the presentation.",
+   "ko": "발표 정말 잘했어요.",
+   "words": [
+    {
+     "w": "presentation",
+     "m": "발표"
+    }
+   ],
+   "tag": "work",
+   "level": 1
+  },
+  {
+   "id": "work-020",
+   "en": "I need your help with something.",
+   "ko": "도움이 좀 필요해요.",
+   "words": [
+    {
+     "w": "help with",
+     "m": "~을 돕다"
+    }
+   ],
+   "tag": "work",
+   "level": 1
+  },
+  {
+   "id": "work-021",
+   "en": "Who's in charge of this project?",
+   "ko": "이 프로젝트 담당자가 누구예요?",
+   "words": [
+    {
+     "w": "in charge of",
+     "m": "~을 담당하는"
+    }
+   ],
+   "tag": "work",
+   "level": 2
+  },
+  {
+   "id": "work-022",
+   "en": "I'll loop you in on the email.",
+   "ko": "그 이메일에 참조로 넣을게요.",
+   "words": [
+    {
+     "w": "loop in",
+     "m": "(대화·메일에) 포함시키다"
+    }
+   ],
+   "tag": "work",
+   "level": 3
+  },
+  {
+   "id": "work-023",
+   "en": "Let's grab lunch sometime.",
+   "ko": "언제 점심 같이 먹어요.",
+   "words": [
+    {
+     "w": "grab lunch",
+     "m": "점심을 간단히 먹다"
+    }
+   ],
+   "tag": "work",
+   "level": 2
+  },
+  {
+   "id": "work-024",
+   "en": "I'm on a call right now.",
+   "ko": "지금 통화 중이에요.",
+   "words": [
+    {
+     "w": "on a call",
+     "m": "통화 중인"
+    }
+   ],
+   "tag": "work",
+   "level": 1
+  },
+  {
+   "id": "work-025",
+   "en": "Can we schedule a meeting for Thursday?",
+   "ko": "목요일에 회의 잡을 수 있을까요?",
+   "words": [
+    {
+     "w": "schedule",
+     "m": "일정을 잡다"
+    }
+   ],
+   "tag": "work",
+   "level": 2
+  },
+  {
+   "id": "work-026",
+   "en": "It's not my area, but I'll find out.",
+   "ko": "제 분야는 아니지만 알아볼게요.",
+   "words": [
+    {
+     "w": "find out",
+     "m": "알아내다"
+    }
+   ],
+   "tag": "work",
+   "level": 2
+  },
+  {
+   "id": "work-027",
+   "en": "Thanks for covering for me.",
+   "ko": "대신 일 봐줘서 고마워요.",
+   "words": [
+    {
+     "w": "cover for",
+     "m": "~의 일을 대신하다"
+    }
+   ],
+   "tag": "work",
+   "level": 3
+  },
+  {
+   "id": "work-028",
+   "en": "I'm sorry for the late reply.",
+   "ko": "답장이 늦어서 죄송해요.",
+   "words": [
+    {
+     "w": "reply",
+     "m": "답장"
+    }
+   ],
+   "tag": "work",
+   "level": 1
+  },
+  {
+   "id": "work-029",
+   "en": "Let's go over the details.",
+   "ko": "세부 사항을 같이 검토해 봐요.",
+   "words": [
+    {
+     "w": "go over",
+     "m": "검토하다"
+    }
+   ],
+   "tag": "work",
+   "level": 2
+  },
+  {
+   "id": "work-030",
+   "en": "I'm heading out. See you tomorrow.",
+   "ko": "저 먼저 갈게요. 내일 봬요.",
+   "words": [
+    {
+     "w": "head out",
+     "m": "나가다, 출발하다"
+    }
+   ],
+   "tag": "work",
+   "level": 2
+  }
+ ]
+}

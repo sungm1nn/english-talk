@@ -1,0 +1,410 @@
+{
+ "id": "health",
+ "title": "병원 & 약국",
+ "emoji": "💊",
+ "version": 1,
+ "cards": [
+  {
+   "id": "health-001",
+   "en": "I'd like to make an appointment.",
+   "ko": "진료 예약하고 싶어요.",
+   "words": [
+    {
+     "w": "make an appointment",
+     "m": "예약하다"
+    }
+   ],
+   "tag": "health",
+   "level": 2
+  },
+  {
+   "id": "health-002",
+   "en": "I'm not feeling well.",
+   "ko": "몸이 좀 안 좋아요.",
+   "words": [
+    {
+     "w": "feel well",
+     "m": "몸 상태가 좋다"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-003",
+   "en": "I have a headache.",
+   "ko": "머리가 아파요.",
+   "words": [
+    {
+     "w": "headache",
+     "m": "두통"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-004",
+   "en": "I've had a fever since last night.",
+   "ko": "어젯밤부터 열이 났어요.",
+   "words": [
+    {
+     "w": "fever",
+     "m": "열"
+    }
+   ],
+   "tag": "health",
+   "level": 2
+  },
+  {
+   "id": "health-005",
+   "en": "My throat is sore.",
+   "ko": "목이 아파요.",
+   "words": [
+    {
+     "w": "sore",
+     "m": "아픈, 따가운"
+    }
+   ],
+   "tag": "health",
+   "level": 2
+  },
+  {
+   "id": "health-006",
+   "en": "I have a runny nose.",
+   "ko": "콧물이 나요.",
+   "words": [
+    {
+     "w": "runny nose",
+     "m": "콧물"
+    }
+   ],
+   "tag": "health",
+   "level": 2
+  },
+  {
+   "id": "health-007",
+   "en": "I've been coughing a lot.",
+   "ko": "기침을 많이 해요.",
+   "words": [
+    {
+     "w": "cough",
+     "m": "기침하다"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-008",
+   "en": "I think I caught a cold.",
+   "ko": "감기에 걸린 것 같아요.",
+   "words": [
+    {
+     "w": "catch a cold",
+     "m": "감기에 걸리다"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-009",
+   "en": "I have a stomachache.",
+   "ko": "배가 아파요.",
+   "words": [
+    {
+     "w": "stomachache",
+     "m": "복통"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-010",
+   "en": "I feel dizzy.",
+   "ko": "어지러워요.",
+   "words": [
+    {
+     "w": "dizzy",
+     "m": "어지러운"
+    }
+   ],
+   "tag": "health",
+   "level": 2
+  },
+  {
+   "id": "health-011",
+   "en": "I hurt my ankle.",
+   "ko": "발목을 다쳤어요.",
+   "words": [
+    {
+     "w": "hurt",
+     "m": "다치게 하다"
+    },
+    {
+     "w": "ankle",
+     "m": "발목"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-012",
+   "en": "It hurts when I walk.",
+   "ko": "걸을 때 아파요.",
+   "words": [
+    {
+     "w": "hurt",
+     "m": "아프다"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-013",
+   "en": "How long have you had these symptoms?",
+   "ko": "이런 증상이 얼마나 됐어요?",
+   "words": [
+    {
+     "w": "symptom",
+     "m": "증상"
+    }
+   ],
+   "tag": "health",
+   "level": 2
+  },
+  {
+   "id": "health-014",
+   "en": "Are you allergic to any medicine?",
+   "ko": "약 알레르기 있으세요?",
+   "words": [
+    {
+     "w": "allergic",
+     "m": "알레르기가 있는"
+    }
+   ],
+   "tag": "health",
+   "level": 2
+  },
+  {
+   "id": "health-015",
+   "en": "Do I need a prescription for this?",
+   "ko": "이거 처방전이 필요한가요?",
+   "words": [
+    {
+     "w": "prescription",
+     "m": "처방전"
+    }
+   ],
+   "tag": "health",
+   "level": 2
+  },
+  {
+   "id": "health-016",
+   "en": "How often should I take this?",
+   "ko": "이거 얼마나 자주 먹어야 해요?",
+   "words": [
+    {
+     "w": "how often",
+     "m": "얼마나 자주"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-017",
+   "en": "Take one tablet twice a day after meals.",
+   "ko": "하루 두 번 식후에 한 알씩 드세요.",
+   "words": [
+    {
+     "w": "tablet",
+     "m": "알약"
+    },
+    {
+     "w": "after meals",
+     "m": "식후"
+    }
+   ],
+   "tag": "health",
+   "level": 2
+  },
+  {
+   "id": "health-018",
+   "en": "Are there any side effects?",
+   "ko": "부작용이 있나요?",
+   "words": [
+    {
+     "w": "side effect",
+     "m": "부작용"
+    }
+   ],
+   "tag": "health",
+   "level": 2
+  },
+  {
+   "id": "health-019",
+   "en": "Do you have something for a cold?",
+   "ko": "감기약 있나요?",
+   "words": [
+    {
+     "w": "for a cold",
+     "m": "감기에 듣는"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-020",
+   "en": "Can I get something for the pain?",
+   "ko": "진통제 좀 주실 수 있나요?",
+   "words": [
+    {
+     "w": "pain",
+     "m": "통증"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-021",
+   "en": "I can't sleep well these days.",
+   "ko": "요즘 잠을 잘 못 자요.",
+   "words": [
+    {
+     "w": "these days",
+     "m": "요즘"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-022",
+   "en": "I need to rest for a few days.",
+   "ko": "며칠 쉬어야 해요.",
+   "words": [
+    {
+     "w": "rest",
+     "m": "쉬다"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-023",
+   "en": "Is it serious?",
+   "ko": "심각한 건가요?",
+   "words": [
+    {
+     "w": "serious",
+     "m": "심각한"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-024",
+   "en": "I'm feeling much better now.",
+   "ko": "이제 훨씬 나아졌어요.",
+   "words": [
+    {
+     "w": "much better",
+     "m": "훨씬 나은"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-025",
+   "en": "I need to call in sick today.",
+   "ko": "오늘 아파서 결근한다고 연락해야 해요.",
+   "words": [
+    {
+     "w": "call in sick",
+     "m": "병가를 내다"
+    }
+   ],
+   "tag": "health",
+   "level": 3
+  },
+  {
+   "id": "health-026",
+   "en": "Does my insurance cover this?",
+   "ko": "이거 보험 적용되나요?",
+   "words": [
+    {
+     "w": "insurance",
+     "m": "보험"
+    },
+    {
+     "w": "cover",
+     "m": "보장하다"
+    }
+   ],
+   "tag": "health",
+   "level": 3
+  },
+  {
+   "id": "health-027",
+   "en": "Where's the nearest pharmacy?",
+   "ko": "가장 가까운 약국이 어디예요?",
+   "words": [
+    {
+     "w": "pharmacy",
+     "m": "약국"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-028",
+   "en": "I'd like to get a check-up.",
+   "ko": "건강 검진을 받고 싶어요.",
+   "words": [
+    {
+     "w": "check-up",
+     "m": "건강 검진"
+    }
+   ],
+   "tag": "health",
+   "level": 2
+  },
+  {
+   "id": "health-029",
+   "en": "Get well soon!",
+   "ko": "빨리 나아!",
+   "words": [
+    {
+     "w": "get well",
+     "m": "회복하다"
+    }
+   ],
+   "tag": "health",
+   "level": 1
+  },
+  {
+   "id": "health-030",
+   "en": "Make sure you drink plenty of water.",
+   "ko": "물 꼭 충분히 마셔요.",
+   "words": [
+    {
+     "w": "plenty of",
+     "m": "충분한"
+    }
+   ],
+   "tag": "health",
+   "level": 2
+  }
+ ]
+}

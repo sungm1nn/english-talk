@@ -1,0 +1,85 @@
+{
+ "version": 1,
+ "packs": [
+  {
+   "id": "greetings",
+   "title": "인사 & 스몰토크",
+   "emoji": "👋",
+   "version": 1,
+   "file": "greetings.json",
+   "count": 30
+  },
+  {
+   "id": "cafe",
+   "title": "카페",
+   "emoji": "☕",
+   "version": 1,
+   "file": "cafe.json",
+   "count": 30
+  },
+  {
+   "id": "restaurant",
+   "title": "식당",
+   "emoji": "🍽️",
+   "version": 1,
+   "file": "restaurant.json",
+   "count": 30
+  },
+  {
+   "id": "shopping",
+   "title": "쇼핑",
+   "emoji": "🛍️",
+   "version": 1,
+   "file": "shopping.json",
+   "count": 30
+  },
+  {
+   "id": "directions",
+   "title": "길 찾기 & 교통",
+   "emoji": "🚇",
+   "version": 1,
+   "file": "directions.json",
+   "count": 30
+  },
+  {
+   "id": "airport",
+   "title": "공항 & 여행",
+   "emoji": "✈️",
+   "version": 1,
+   "file": "airport.json",
+   "count": 30
+  },
+  {
+   "id": "hotel",
+   "title": "호텔",
+   "emoji": "🏨",
+   "version": 1,
+   "file": "hotel.json",
+   "count": 30
+  },
+  {
+   "id": "work",
+   "title": "회사 & 업무",
+   "emoji": "💼",
+   "version": 1,
+   "file": "work.json",
+   "count": 30
+  },
+  {
+   "id": "plans",
+   "title": "친구와 약속",
+   "emoji": "🎉",
+   "version": 1,
+   "file": "plans.json",
+   "count": 30
+  },
+  {
+   "id": "health",
+   "title": "병원 & 약국",
+   "emoji": "💊",
+   "version": 1,
+   "file": "health.json",
+   "count": 30
+  }
+ ]
+}
